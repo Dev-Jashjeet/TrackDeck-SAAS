@@ -2,7 +2,7 @@
     try {
         let headerEmail = document.querySelector(".heading-text");
         let homePageEmail = document.querySelector(".email-head");
-        headerEmail.innerText = `Welcome, ${homePageEmail.innerText}`;
+        headerEmail.innerText = `Welcome, ${homePageEmail.innerText}`; 
     }
     catch (e) {
         console.log(e);
